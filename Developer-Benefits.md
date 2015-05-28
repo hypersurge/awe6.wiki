@@ -14,15 +14,15 @@ Here are some at-a-glance benefits towards developing games using frameworks, an
 ## Ok Sold, But Why awe6? ##
 
   * Designed to relieve pain.  This framework was developed by senior developers with tens of thousands of hours of professional games development team experience for one purpose - to build great games easily.
-  * Versatility / adaptable architecture - this framework was designed for games of [any type](GameGenres.md).
+  * Versatility / adaptable architecture - this framework was designed for games of any type.
   * Top down approach.  By addressing game design using [Inversion Of Control](http://en.wikipedia.org/wiki/Inversion_of_control) focus is on flow, relationships and reuse (rather than spaghetti).
   * Talk in plain language.  A game is described as a collection of scenes which allow entities to interact with one another and their respective agendas.
   * More [design patterns](http://en.wikipedia.org/wiki/Design_pattern_(computer_science)) than we'd care to list.  They're pretty much all in here (except Singleton!), doing the job they need to do without ego.
   * Ready-to-run boilerplate.  Fully [Agile](http://en.wikipedia.org/wiki/Agile_software_development) methodology friendly out of the tin ... every project starts from a working, compilable game ... iterate until "complete".
-  * Follows strict and mature [conventions](CodingConventions.md) leading to development benefits such as [Solid](http://en.wikipedia.org/wiki/Solid_(object-oriented_design)).
+  * Follows strict and mature [conventions](Coding-Conventions) leading to development benefits such as [Solid](http://en.wikipedia.org/wiki/Solid_(object-oriented_design)).
   * Future proof.  Platform agnostic declarative interfaces means this framework is concerned with what (constant), not how (flux).
   * Leverages the great work of others.  Encourages the inclusion of the "best tool for the job" (e.g. physics, rendering etc) via third party libraries rather than provide one-stop-shop lesser alternatives.
-  * Proven and deployed.  Millions of gamers have enjoyed [games made with awe6](DeveloperGallery.md), you can be sure it is robust.
+  * Proven and deployed.  Millions of gamers have enjoyed [games made with awe6](Showcase), you can be sure it is robust.
   * This framework is just the beginning.  Designed to drive IDEs, commercial component channels, dynamically loaded libraries and multi platform targets, the awe6 story is just beginning.
 
 ## Community Framework (e.g. awe6 under MIT license) vs Developing Proprietary Framework? ##
@@ -36,4 +36,3 @@ Here are some at-a-glance benefits towards developing games using frameworks, an
   * Accepts reality.  Any client side proprietary code can be decompiled - there are no secrets so embrace the positive benefits of sharealike.
   * "Free" software is not anti-commercial, but highly evolved commercialism with the emphasis on value.  Sell these virtues for real money as unique selling points!
 
-Want to know more?  Further understanding of awe6's philosophy can be obtained from the [reading list](ReadingList.md).

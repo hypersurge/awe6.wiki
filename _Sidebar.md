@@ -18,7 +18,7 @@
     * [Scene](ComponentScene)
     * [Session](ComponentSession)
 * Using awe6
-  * [Installation Instructions](QuickStart)
+  * [Installation Instructions](Quick-Start)
   * [Hello World](ExampleHelloWorld)
   * [API](API)
   * [Release Notes](ReleaseNotes)

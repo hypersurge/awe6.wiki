@@ -22,6 +22,23 @@ High level concepts must be balanced by deployable practical tools.  So this fra
 
 ![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/awe6Overview.png)
 
+<img src="https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/awe6Overview.png" width="600" height="600" border="0" alt="awe6 overview" usemap="#awe6Overview" />
+
+<map name="awe6Overview">
+<area shape="rect" coords="260,11,352,115" href="https://github.com/hypersurge/awe6/wiki/ComponentFactory" target="_top" alt="Factory" title="Factory"    />
+<area shape="rect" coords="103,41,195,145" href="https://github.com/hypersurge/awe6/wiki/ComponentOverlay" target="_top" alt="Overlay" title="Overlay"    />
+<area shape="rect" coords="404,43,496,147" href="https://github.com/hypersurge/awe6/wiki/ComponentPreloader" target="_top" alt="Preloader" title="Preloader"    />
+<area shape="rect" coords="33,126,125,230" href="https://github.com/hypersurge/awe6/wiki/ComponentInputs" target="_top" alt="Inputs" title="Inputs"    />
+<area shape="rect" coords="469,123,561,227" href="https://github.com/hypersurge/awe6/wiki/ComponentAssets" target="_top" alt="Assets" title="Assets"    />
+<area shape="rect" coords="103,208,195,312" href="https://github.com/hypersurge/awe6/wiki/ComponentAudio" target="_top" alt="Audio" title="Audio"    />
+<area shape="rect" coords="403,212,495,316" href="https://github.com/hypersurge/awe6/wiki/ComponentSession" target="_top" alt="Session" title="Session"    />
+<area shape="rect" coords="231,234,368,338" href="https://github.com/hypersurge/awe6/wiki/ComponentScene" target="_top" alt="Scene" title="Scene"    />
+<area shape="rect" coords="111,374,486,478" href="https://github.com/hypersurge/awe6/wiki/ComponentEntity" target="_top" alt="Entity" title="Entity"    />
+<area shape="rect" coords="251,478,349,570" href="https://github.com/hypersurge/awe6/wiki/ComponentMessages" target="_top" alt="Messages" title="Messages"    />
+<area shape="rect" coords="208,140,383,232" href="https://github.com/hypersurge/awe6/wiki/ComponentKernel" target="_top" alt="Kernel" title="Kernel"    />
+</map>
+
+
   * [Factory](ComponentFactory): creates all subsequent components based on configuration.
   * [Kernel](ComponentKernel): handles updates and services.  The "main loop" in gaming terms.
     * [Preloader](ComponentPreloader): loads initial resources.

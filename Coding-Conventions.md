@@ -37,4 +37,4 @@ No convention should be considered definitive - many of these choices may not be
   * Casting avoided.
   * Two phase initialization avoided.
   * Statics & Singletons eliminated.
-  * All Interfaces inline documented for use with [ChxDoc](http://code.google.com/p/caffeine-hx/wiki/ChxDoc).
+  * All Interfaces inline documented.

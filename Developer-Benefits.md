@@ -1,4 +1,4 @@
-# Why is awe6 Useful? / The Sales Pitch. #
+# Why Might awe6 be Useful? #
 
 Here are some at-a-glance benefits towards developing games using frameworks, and the benefits to making awe6 your framework of choice:
 

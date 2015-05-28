@@ -6,10 +6,7 @@
 ```
 haxelib install awe6
 ```
-
-
 ---
-
 
 # Windows Operating Systems #
 
@@ -24,7 +21,7 @@ haxelib run awe6 install
 
 ### Starting a new awe6 Swf project with FlashDevelop ###
 
-![https://awe6.googlecode.com/svn/trunk/assets/templates/flashDevelop/Projects/313%20Haxe%20-%20awe6%20Swf%20Project/Project.png](https://awe6.googlecode.com/svn/trunk/assets/templates/flashDevelop/Projects/313%20Haxe%20-%20awe6%20Swf%20Project/Project.png)
+![](https://raw.githubusercontent.com/hypersurge/awe6/master/assets/templates/flashDevelop/Projects/313%20Haxe%20-%20awe6%20Swf%20Project/Project.png)
 
   * Open FlashDevelop.
   * _Project > New Project > Haxe > awe6 Project_
@@ -36,7 +33,7 @@ haxelib run awe6 install
 
 ### Starting a new awe6 OpenFL project with FlashDevelop ###
 
-![https://awe6.googlecode.com/svn/trunk/assets/templates/flashDevelop/Projects/373%20Haxe%20-%20awe6%20OpenFL%20Project/Project.png](https://awe6.googlecode.com/svn/trunk/assets/templates/flashDevelop/Projects/373%20Haxe%20-%20awe6%20OpenFL%20Project/Project.png)
+![](https://raw.githubusercontent.com/hypersurge/awe6/master/assets/templates/flashDevelop/Projects/373%20Haxe%20-%20awe6%20OpenFL%20Project/Project.png)
 
   * Open FlashDevelop.
   * _Project > New Project > Haxe > awe6 OpenFL Project_
@@ -50,7 +47,7 @@ haxelib run awe6 install
 
 ### Starting a new awe6 CreateJS project with FlashDevelop ###
 
-![https://awe6.googlecode.com/svn/trunk/assets/templates/flashDevelop/Projects/374%20Haxe%20-%20awe6%20CreateJS%20Project/Project.png](https://awe6.googlecode.com/svn/trunk/assets/templates/flashDevelop/Projects/374%20Haxe%20-%20awe6%20CreateJS%20Project/Project.png)
+![](https://raw.githubusercontent.com/hypersurge/awe6/master/assets/templates/flashDevelop/Projects/374%20Haxe%20-%20awe6%20CreateJS%20Project/Project.png)
 
   * Open FlashDevelop.
   * _Project > New Project > Haxe > awe6 CreateJS Project_
@@ -75,27 +72,19 @@ haxelib run awe6 install
 ```
 haxelib run awe6 create project swf <projectname> <packagename> <author>
 ```
-
   * Create an awe6 OpenFL project:
-
 ```
 haxelib run awe6 create project openfl <projectname> <packagename> <author>
 ```
-
   * Create an awe6 CreateJS project:
-
 ```
 haxelib run awe6 create project createjs <projectname> <packagename> <author>
 ```
-
   * Add new Scenes with:
-
 ```
 haxelib run awe6 create scene <projectname> <packagename> <author>
 ```
-
   * Add new Entities with:
-
 ```
 haxelib run awe6 create entity <projectname> <packagename> <author>
 ```
@@ -109,5 +98,5 @@ haxelib run awe6 create entity <projectname> <packagename> <author>
   * See ExampleHelloWorld.
   * Read Game From Scratch's [tutorial](http://www.gamefromscratch.com/post/2013/05/14/A-closer-look-at-the-Awe6-Haxe-game-engine.aspx).
   * Create a new project using the templates explained above.
-  * See more detailed platform specific demos [/trunk/demos/](http://code.google.com/p/awe6/source/browse/#svn%2Ftrunk%2Fdemos%2F).
+  * See more detailed platform specific demos [/demos/](https://github.com/hypersurge/awe6/tree/master/demos).
   * Ask questions in the [awe6 Google group](http://groups.google.com/group/awe6) - all questions welcomed, we respond fast.

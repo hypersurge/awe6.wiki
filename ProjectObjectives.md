@@ -1,10 +1,10 @@
-![https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/icons/awe6.png]
+![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/icons/awe6.png)
 
 `awe6` is `game` inverted.
 
 Its purpose is to create a scalable, flexible and approachable tool to assist in the rapid development of [quality games](DeveloperGallery.md).  What [types of game](GameGenres.md), and for what type of platform are intentionally undefined to embrace extensibility.
 
-[https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/gamesThumbs.jpg](DeveloperGallery)
+[![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/gamesThumbs.jpg)](DeveloperGallery)
 
 ## What's The "Big Idea"? ##
 
@@ -20,7 +20,7 @@ The framework is [open source](http://www.opensource.org/licenses/mit-license.ph
 
 High level concepts must be balanced by deployable practical tools.  So this framework comes "ready to run" with a shallow heirarchy providing easy access to frequently required services (e.g. user input, assets and audio).  The heirarchy and associated concepts are:
 
-[https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/awe6Overview.png]
+![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/awe6Overview.png)
 
   * [Factory](ComponentFactory): creates all subsequent components based on configuration.
   * [Kernel](ComponentKernel): handles updates and services.  The "main loop" in gaming terms.
@@ -41,7 +41,7 @@ The independent casual game developer / small team represents the target user of
 
 The Next Big Thing comes along too often to develop specifically for it.  Therefore awe6 is a collection of declarative interfaces, intended to be platform agnostic.  For practical purposes there is a working implementation targeting today's Big Things (HTML5, SWF, Android, iOS).
 
-[https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/platformLogos.png]
+![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/platformLogos.png)
 
 ### Approach ###
 

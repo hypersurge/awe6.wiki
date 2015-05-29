@@ -2,6 +2,7 @@
   * [Objectives](Home)
   * [Game Showcase](Showcase)
   * [Developer Benefits](Developer-Benefits)
+  * [Presentations](Public-Presentations)
   * Key Components
     * [Assets](Component-Assets)
     * [Audio](Component-Audio)

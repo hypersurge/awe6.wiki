@@ -2,9 +2,9 @@
 
 `awe6` is `game` inverted.
 
-Its purpose is to create a scalable, flexible and approachable tool to assist in the rapid development of [quality games](Developer-Gallery).  What types of game, and for what type of platform are intentionally undefined to embrace extensibility.
+Its purpose is to create a scalable, flexible and approachable tool to assist in the rapid development of [quality games](Showcase).  What types of game, and for what type of platform are intentionally undefined to embrace extensibility.
 
-[![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/gamesThumbs.jpg)](Developer-Gallery)
+[![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/gamesThumbs.jpg)](Showcase)
 
 ## What's The "Big Idea"? ##
 
@@ -12,7 +12,7 @@ This framework adopts an entity component approach (rather than a deep heirarchy
 
 All components are created using factory methods, and each component provides further methods to allow injection of child components.  Thus an inversion of control is achieved: a Factory populates components based on starting state (configuration) and subsequent controllers defined within those components (reacting to user input).  A new "game" is defined by a new configuration.  Therefore reuse of modular code is achieved.  Crucially, automated reuse of modular code becomes possible - including runtime adaptation.
 
-The [interface](API) has been designed to encourage entities to extend existing libraries whenever possible - awe6 is a framework rather than a games development kit so (with the exception of the [batteries included](Project-Objectives#Batteries_included)) should normally be considered a facade or the "cement between the bricks".
+The [interface](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/index.html) has been designed to encourage entities to extend existing libraries whenever possible - awe6 is a framework rather than a games development kit so (with the exception of the [batteries included](Project-Objectives#Batteries_included)) should normally be considered a facade or the "cement between the bricks".
 
 The framework is [open source](http://www.opensource.org/licenses/mit-license.php), while the option for proprietary components is unrestricted.  The adoption and upgrade rates of the framework is benefited by a permissive license, thus expanding the market opportunity for commercial components.
 

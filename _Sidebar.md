@@ -17,7 +17,7 @@
 * Using awe6
   * [Installation Instructions](Quick-Start)
   * [Hello World](Example-HelloWorld)
-  * [API](Api)
+  * [API](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/index.html)
   * [Release Notes](https://github.com/hypersurge/awe6/releases)
   * [Mobile Device Deployment](Mobile-Device-Deployment)
   * [Further Help](http://groups.google.com/group/awe6)

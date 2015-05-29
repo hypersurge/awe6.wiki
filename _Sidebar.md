@@ -1,6 +1,6 @@
 * Overview
   * [Objectives](Home)
-  * [Game Showcase](Developer-Gallery)
+  * [Game Showcase](Showcase)
   * [Developer Benefits](Developer-Benefits)
   * Key Components
     * [Assets](Component-Assets)

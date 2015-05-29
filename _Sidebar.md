@@ -1,9 +1,7 @@
 * Overview
   * [Objectives](Home)
-  * [Gallery & Examples](Developer-Gallery)
-  * [Benefits](Developer-Benefits)
-  * [Coding Conventions](Coding-Conventions)
-  * [Tasks Under Construction](ToDo)
+  * [Game Showcase](Developer-Gallery)
+  * [Developer Benefits](Developer-Benefits)
   * Key Components
     * [Assets](Component-Assets)
     * [Audio](Component-Audio)
@@ -19,10 +17,10 @@
 * Using awe6
   * [Installation Instructions](Quick-Start)
   * [Hello World](Example-HelloWorld)
-  * [API](API)
+  * [API](Api)
   * [Release Notes](https://github.com/hypersurge/awe6/releases)
   * [Mobile Device Deployment](Mobile-Device-Deployment)
   * [Further Help](http://groups.google.com/group/awe6)
-* Multi Device Online Demos
-  * [Flash](Demo-Flash)
-  * [HTML5](Demo-Html5)
+  * Contributions
+    * [Coding Conventions](Coding-Conventions)
+    * [Tasks Under Construction](ToDo)

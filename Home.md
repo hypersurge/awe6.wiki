@@ -1,10 +1,9 @@
 ![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/icons/awe6.png)
 
-`awe6` is `game` inverted.
-
-Its purpose is to create a scalable, flexible and approachable tool to assist in the rapid development of [quality games](Showcase).  What types of game, and for what type of platform are intentionally undefined to embrace extensibility.
-
-[![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/gamesThumbs.jpg)](Showcase)
+For game developers who risk being made obsolete by “The Next Big Thing” (TNBT),
+awe6, the inverted game framework, is a development tool focused on Future Proofing.
+It provides a shared language for all team members, for any game, for any platform.
+It embraces TNBT, is open source, and is designed to power any genre of [game](Showcase).
 
 ## What's The "Big Idea"? ##
 
@@ -48,3 +47,5 @@ The Next Big Thing comes along too often to develop specifically for it.  Theref
   1. Cross platform interfaces defining top level game functionality. All public signatures are platform agnostic.
   1. [Haxe](http://www.haxe.org) implementation of all model and controller functionality.  All code runs on supported haxe targets (swf, js, cpp).
   1. Platform specific implementation of view and input functionality using custom driver packages (flash, openFL, createJS are included).
+
+[![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/gamesThumbs.jpg)](Showcase)

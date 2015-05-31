@@ -1,6 +1,6 @@
 [![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/icons/session.png)](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/types/awe6/interfaces/ISession.html)
 
-When gameplay experience requires some stateful persistence - e.g. when returning to the game, or even between [Scenes](ComponentScene.md) the Session can be used to store the game state.
+When gameplay experience requires some stateful persistence - e.g. when returning to the game, or even between [Scenes](Component-Scene) the Session can be used to store the game state.
 
 As all games are different, and all state persitence requirements different the default implementation of Session is somewhat abstract, and therefore arguably of limited use.
 

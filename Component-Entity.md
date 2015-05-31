@@ -16,4 +16,4 @@ Entities can provide simple functionality such as being a property holder or val
 
 ## Did you know? ##
 
-  * Using `getEntitiesByClass` allows almost infinitely adaptable access to any group of Entities in the current [Scene](Component-Scened).  Whilst remaining 100% type safe!
+  * Using `getEntitiesByClass` allows almost infinitely adaptable access to any group of Entities in the current [Scene](Component-Scene).  Whilst remaining 100% type safe!

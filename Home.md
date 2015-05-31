@@ -5,7 +5,7 @@ awe6, the inverted game framework, is a development tool focused on Future Proof
 It provides a shared language for all team members, for any game, for any platform.
 It embraces TNBT, is open source, and is designed to power any genre of [game](Showcase).
 
-## What's The "Big Idea"? ##
+## Architecture ##
 
 This framework adopts an entity component approach (rather than a deep heirarchy structure).  For merits of such an approach please read [Britt L Hannah's article](http://devmaster.net/posts/2820/object-oriented-game-design). Additional benefits can be [found here](Developer-Benefits).
 
@@ -47,5 +47,7 @@ The Next Big Thing comes along too often to develop specifically for it.  Theref
   1. Cross platform interfaces defining top level game functionality. All public signatures are platform agnostic.
   1. [Haxe](http://www.haxe.org) implementation of all model and controller functionality.  All code runs on supported haxe targets (swf, js, cpp).
   1. Platform specific implementation of view and input functionality using custom driver packages (flash, openFL, createJS are included).
+
+### Showcase ###
 
 [![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/gamesThumbs.jpg)](Showcase)

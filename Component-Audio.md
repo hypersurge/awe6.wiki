@@ -4,9 +4,9 @@ Sounds and music over multiple channels are handled by the AudioManager.  It pro
 
 ## Things you should know about Audio ##
 
-  * [AudioManager](https://github.com/hypersurge/awe6/blob/master/lib/awe6/core/AAudioManager.hx) comes ready to run (it's automatically composed in [Kernel](Component-Kernel)).
+  * [AudioManager](https://github.com/hypersurge/awe6/blob/master/lib/awe6/core/AudioManager.hx) comes ready to run (it's automatically composed in [Kernel](Component-Kernel)).
   * Any sound must be an [Asset](Component-Assets) referenced by unique key.
-  * [AudioChannels](https://github.com/hypersurge/awe6/blob/master/lib/awe6/interfaces/EAudioChannel.hx) allow discrete control or transformation of multiple sounds.
+  * [AudioChannels](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/types/awe6/interfaces/EAudioChannel.html) allow discrete control or transformation of multiple sounds.
   * Implements [IAudioManager](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/types/awe6/interfaces/IAudioManager.html).
 
 ## Did you know? ##

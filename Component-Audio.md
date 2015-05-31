@@ -1,13 +1,13 @@
-[![](https://awe6.googlecode.com/svn/trunk/docs/images/icons/audio.png)](https://awe6.googlecode.com/svn/tags/api/types/awe6/interfaces/IAudioManager.html)
+[![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/icons/audio.png)](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/types/awe6/interfaces/IAudioManager.html)
 
 Sounds and music over multiple channels are handled by the AudioManager.  It provides a centralised manager to start, stop or transform audio.
 
 ## Things you should know about Audio ##
 
-  * [AudioManager](https://code.google.com/p/awe6/source/browse/trunk/app/src/awe6/core/AudioManager.hx) comes ready to run (it's automatically composed in [Kernel](ComponentKernel.md)).
-  * Any sound must be an [Asset](ComponentAssets.md) referenced by unique key.
-  * [AudioChannels](https://code.google.com/p/awe6/source/browse/trunk/app/src/awe6/interfaces/EAudioChannel.hx) allow discrete control or transformation of multiple sounds.
-  * Implements [IAudioManager](https://awe6.googlecode.com/svn/tags/api/types/awe6/interfaces/IAudioManager.html).
+  * [AudioManager](https://github.com/hypersurge/awe6/blob/master/lib/awe6/core/AAudioManager.hx) comes ready to run (it's automatically composed in [Kernel](Component-Kernel)).
+  * Any sound must be an [Asset](Component-Assets) referenced by unique key.
+  * [AudioChannels](https://github.com/hypersurge/awe6/blob/master/lib/awe6/interfaces/EAudioChannel.hx) allow discrete control or transformation of multiple sounds.
+  * Implements [IAudioManager](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/types/awe6/interfaces/IAudioManager.html).
 
 ## Did you know? ##
 

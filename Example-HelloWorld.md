@@ -1,6 +1,6 @@
 # Hello World Example #
 
-This is a simple Flash target example.
+This is a simple Flash target example, you will benefit from having the [Flash Player for Developers](https://www.adobe.com/support/flashplayer/downloads.html) installed (to run the generated swf).  It is also recommended that you first become familiar with [Haxe](http://haxe.org/documentation/introduction/language-introduction.html).
 
 Create file "HelloWorld.hx":
 ```haxe

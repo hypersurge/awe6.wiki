@@ -3,7 +3,7 @@
 This is a simple Flash target example.
 
 Main.hx
-```
+```haxe
 package ;
 import awe6.extras.gui.Text;
 import awe6.Types;

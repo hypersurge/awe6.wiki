@@ -2,16 +2,16 @@
 
 This is a simple Flash target example.
 
-Main.hx
+Create file "HelloWorld.hx":
 ```haxe
 package ;
 import awe6.extras.gui.Text;
 import awe6.Types;
 import flash.Lib;
 
-class Main 
+class HelloWorld 
 {	
-	static function main() 
+	static public function main() 
 	{
 		var l_config = '<?xml version="1.0" encoding="utf-8"?><data><message>Hello World!</message></data>';
 		new Factory( Lib.current, false, l_config ); 
@@ -29,16 +29,11 @@ class Factory extends AFactory
 }
 ```
 
-And compile with HelloWorld.hxml
-```
--lib awe6
--swf-header 600:400:25:FFFFFF
--swf-version 10
--swf awe6.swf
--main Main
--cmd awe6.swf
-```
+And compile with command:
 
+```
+haxe -main HelloWorld -lib awe6 -swf HelloWorld.swf -swf-header 600:400:25:FFFFFF
+```
 Result will be a 600x400 white swf with "Hello World!" written in sans serif font top left corner.
 
-To do more, override more methods of AFactory ... see our FlashDevelop template files (or Mac/Linux haxelib run script) for an example which includes multiple scenes, asset manager and custom overlay.
+To do more, override more methods of AFactory ... see our FlashDevelop template files (or Mac/Linux haxelib run script) for an example which includes multiple scenes, asset manager and custom overlay.  More information can be found in the [installation instructions](Quick-Start).

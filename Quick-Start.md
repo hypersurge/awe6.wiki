@@ -63,7 +63,7 @@ haxelib run awe6 install
 
 # Mac or Linux Operating Systems #
 
-  * Choose a [Haxe IDE](http://haxe.org/com/ide)
+  * Choose a [Haxe IDE](http://haxe.org/documentation/introduction/editors-and-ides.html)
 
 ### Starting a new project with awe6 ###
 

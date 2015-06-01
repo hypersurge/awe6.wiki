@@ -1,2 +1,1 @@
---------------
 [Objectives](Home) &nbsp; | &nbsp; [Installation Instructions](Quick-Start) &nbsp; | &nbsp; [API](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/index.html) &nbsp; | &nbsp; [Game Showcase](Showcase)

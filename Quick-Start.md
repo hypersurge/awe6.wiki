@@ -97,6 +97,7 @@ haxelib run awe6 create entity <projectname> <packagename> <author>
 
   * See [HelloWorld](Example-HelloWorld) example.
   * Read Game From Scratch's [tutorial](http://www.gamefromscratch.com/post/2013/05/14/A-closer-look-at-the-Awe6-Haxe-game-engine.aspx).
+  * Read Shane Johnson's [guide](http://ultravisual.co.uk/blog/2014/02/18/the-awesome-awe6-haxe-game-framework/)
   * Create a new project using the templates explained above.
   * See more detailed platform specific demos [/demos/](https://github.com/hypersurge/awe6/tree/master/demos).
   * Ask questions in the [awe6 Google group](http://groups.google.com/group/awe6) - all questions welcomed, we respond fast.

@@ -20,17 +20,17 @@ To use awe6 with your OpenFL project add the following line to your OpenFL proje
 <haxelib name="awe6" />
 ```
 
-Alternatively create a new awe6 OpenFL project using the templates included in the haxelib installation.  See Quick-Start for more information.
+Alternatively create a new awe6 OpenFL project using the templates included in the haxelib installation.  See [here](Quick-Start) for more information.
 
-Please note many subtle variances currently exist between the OpenFL and Flash APIs so code methodically and consider fallbacks.  Specifically avoid frequent draw(), masks, filters, negative matrix transformations or complex Sounds.  The other drawback of a native approach is that existing ActionScript libraries may not be available to your project.
+Please note many subtle variances currently exist between the OpenFL and Flash APIs so code methodically and consider fallbacks.  Specifically avoid frequent draw(), masks, filters, negative matrix transformations or complex Sounds.  The other drawback of a native approach is that existing ActionScript or JS libraries may not be available to your project.
 
 To deploy to iOS a Mac is required.
 
 ## Adobe AIR ##
 
-Converts any SWF to a mobile app.  The majority of the Flash API is available and works generally as expected.  Conventional DisplayList usage can be slow, so use of flash.display.Bitmap (which has been optimised for use with mobile devices) is a basic requirement.  Using GPU specific libraries (e.g. Starling or Away3D) is also increasingly effective.
+Converts any SWF to a native app.  The majority of the Flash API is available and works generally as expected.  Conventional DisplayList usage can be slow, so use of flash.display.Bitmap (which has been optimised for use with mobile devices) is a basic requirement.  Using GPU specific libraries (e.g. Starling or Away3D) is also increasingly effective.
 
-Follow these steps to target your game to Web via awe6 + Flash Player, iPhone, iPod, iPad, Android via awe6 + AIR:
+Follow these steps to target your game to iOS or Android via awe6 + AIR:
 
   1. Install [AIR SDK (2.7+)](http://www.adobe.com/products/air/sdk/).
   1. Follow the [Quick Start Tutorial](Quick-Start) and build an awe6 application.

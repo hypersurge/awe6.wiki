@@ -43,7 +43,7 @@ The Next Big Thing comes along too often to develop specifically for it.  Theref
 
   1. Cross platform interfaces defining top level game functionality. All public signatures are platform agnostic.
   1. [Haxe](http://www.haxe.org) implementation of all model and controller functionality.  All code runs on supported haxe targets (swf, js, cpp).
-  1. Platform specific implementation of view and input functionality using custom driver packages (flash, openFL, createJS are included).
+  1. Platform specific implementation of view and input functionality using custom driver packages (flash, openFL, createJS are included, kha is under development).
 
 ### Showcase ###
 

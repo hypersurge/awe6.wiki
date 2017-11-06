@@ -1,4 +1,4 @@
-![](https://awe6.googlecode.com/svn/trunk/docs/images/IosMockup.jpg)
+![](https://raw.githubusercontent.com/hypersurge/awe6/master/docs/images/IosMockup.jpg)
 
 You can readily deploy your awe6 powered games to multiple mobile devices (e.g. iOS, Android).  There are various approaches, each with its respective pros and cons.  Please note the author of awe6 is a fan of HTML5 as it represents a ubiquitous platform that can run as web app or hybrid-native app.
 

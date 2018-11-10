@@ -45,11 +45,11 @@ haxelib run awe6 install
     * Add new Scenes with _Project > Right Click > Add > awe6 > New Scene_
     * Add new Entities with _Project > Right Click > Add > awe6 > New Entity_
 
-### Starting a new awe6 CreateJS project with FlashDevelop ###
+### Starting a new awe6 CreateJS project with FlashDevelop / HaxeDevelop ###
 
 ![](https://raw.githubusercontent.com/hypersurge/awe6/master/assets/templates/flashDevelop/Projects/374%20Haxe%20-%20awe6%20CreateJS%20Project/Project.png)
 
-  * Open FlashDevelop.
+  * Open FlashDevelop / HaxeDevelop.
   * _Project > New Project > Haxe > awe6 CreateJS Project_
   * Hit F5 to compile & run (a webserver will launch).
   * Extend / modify as required.
@@ -57,6 +57,17 @@ haxelib run awe6 install
     * Add new Scenes with _Project > Right Click > Add > awe6 > New Scene_
     * Add new Entities with _Project > Right Click > Add > awe6 > New Entity_
 
+### Starting a new awe6 PixiJS project with FlashDevelop / HaxeDevelop ###
+
+![](https://raw.githubusercontent.com/hypersurge/awe6/master/assets/templates/flashDevelop/Projects/375%20Haxe%20-%20awe6%20PixiJS%20Project/Project.png)
+
+  * Open FlashDevelop / HaxeDevelop.
+  * _Project > New Project > Haxe > awe6 PixiJS Project_
+  * Hit F5 to compile & run (a webserver will launch).
+  * Extend / modify as required.
+    * Add new assets to bin/assets (automatically added to preloader).
+    * Add new Scenes with _Project > Right Click > Add > awe6 > New Scene_
+    * Add new Entities with _Project > Right Click > Add > awe6 > New Entity_
 
 ---
 
@@ -79,6 +90,10 @@ haxelib run awe6 create project openfl <projectname> <packagename> <author>
   * Create an awe6 CreateJS project:
 ```
 haxelib run awe6 create project createjs <projectname> <packagename> <author>
+```
+  * Create an awe6 PixiJS project:
+```
+haxelib run awe6 create project pixijs <projectname> <packagename> <author>
 ```
   * Add new Scenes with:
 ```

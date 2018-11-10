@@ -4,11 +4,11 @@ You can readily deploy your awe6 powered games to multiple mobile devices (e.g. 
 
 ## Mobile Web / HTML5 ##
 
-Run mobile games directly in the browser using HTML5.  Games can even be saved to the home-screen (using AppCache) to give the "app" experience.  Benefits include no delays in App Store approval, no privacy concerns, easy social media integration.  Various monetization and advertising revenue options now exist.
+Run mobile games directly in the browser using HTML5.  Games can even be saved to the home-screen to give the "app" experience.  Benefits include no delays in App Store approval, no privacy concerns, easy social media integration.  Various monetization and advertising revenue options now exist.
 
-To make a game with awe6 that targets HTML5 use either OpenFL-html5 or the CreateJS driver and template provided in awe6 version 2.3+.
+To make a game with awe6 that targets HTML5 use either CreateJS driver, PixiJS driver or OpenFL-html5 driver.  Templates are provided for each driver.
 
-Hybrid-native apps that wrap HTML5 content can be made with various toolkits including [Adobe's PhoneGap](http://phonegap.com), [Intel's XDK](https://software.intel.com/en-us/intel-xdk), [Ludei's CocoonJS](https://www.ludei.com/cocoonjs/).
+Hybrid-native apps that wrap HTML5 content can be made with various toolkits including [Adobe's PhoneGap](http://phonegap.com), [Apache's Cordova](https://cordova.apache.org/), [Ludei's CocoonJS](https://www.ludei.com/cocoonjs/).
 
 ## OpenFL ##
 

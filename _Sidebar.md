@@ -17,7 +17,7 @@
     * [Session](Component-Session)
 * Using awe6
   * [Installation Instructions](Quick-Start)
-  * [API](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/index.html)
+  * [API](https://hypersurge.github.io/awe6/api/)
   * [Release Notes](https://github.com/hypersurge/awe6/releases)
   * [Mobile Device Deployment](Mobile-Device-Deployment)
   * [Further Help](http://groups.google.com/group/awe6)

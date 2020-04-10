@@ -1,1 +1,1 @@
-[Code](http://github.com/hypersurge/awe6) &nbsp; | &nbsp; [Objectives](Home) &nbsp; | &nbsp; [Installation Instructions](Quick-Start) &nbsp; | &nbsp; [API](http://htmlpreview.github.io/?https://raw.githubusercontent.com/hypersurge/awe6/api/index.html) &nbsp; | &nbsp; [Game Showcase](Showcase)
+[Code](http://github.com/hypersurge/awe6) &nbsp; | &nbsp; [Objectives](Home) &nbsp; | &nbsp; [Installation Instructions](Quick-Start) &nbsp; | &nbsp; [API](https://hypersurge.github.io/awe6/api/) &nbsp; | &nbsp; [Game Showcase](Showcase)
